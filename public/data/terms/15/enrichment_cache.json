@@ -423,6 +423,462 @@
       "submitters": "Ministru kabinets",
       "committee": "",
       "purposeText": ""
+    },
+    "106/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/862F3F31540E7882C2258ECA003C71FD?OpenDocument",
+      "billTitle": "Par Konvencijas par kibernoziegumiem otro papildu protokolu par pastiprinātu sadarbību un elektronisko pierādījumu izpaušanu",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "103/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/BA49FEC876D7C6BCC2258ECA003B017C?OpenDocument",
+      "billTitle": "Par Partnerības nolīgumu starp Eiropas Savienību un tās dalībvalstīm, no vienas puses, un Āfrikas, Karību jūras reģiona un Klusā okeāna valstu organizācijas dalībvalstīm, no otras puses",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "107/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/43DEFBBCE9CB09BFC2258ECA003CD786?OpenDocument",
+      "billTitle": "Grozījums likumā 'Par Konvenciju par kibernoziegumiem un Konvencijas par kibernoziegumiem Papildu protokolu par rasisma un ksenofobijas noziedzīgajiem nodarījumiem, kas tiek izdarīti datorsistēmās'",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "108/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/47AA433DBAAB298DC2258ECA003D267E?OpenDocument",
+      "billTitle": "Par Partnerības nolīgumu starp Eiropas Savienību un tās dalībvalstīm, no vienas puses, un Dienvidu kopējo tirgu, Argentīnas Republiku, Brazīlijas Federatīvo Republiku, Paragvajas Republiku un Urugvajas Austrumu Republiku, no otras puses",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "109/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/4A9CD4444E4241AAC2258ECA003E521C?OpenDocument",
+      "billTitle": "Grozījumi Ostu likumā",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "111/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/DBDE5A47352D699AC2258ECF0041785F?OpenDocument",
+      "billTitle": "Grozījums Autoceļu lietošanas nodevas likumā",
+      "status": "Izsludināts",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "112/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/ECDB8941992EA34BC2258ECF0041C031?OpenDocument",
+      "billTitle": "Grozījums Enerģētikas likumā",
+      "status": "Izsludināts",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "114/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/0B1447D422198C20C2258ECF004AC6FD?OpenDocument",
+      "billTitle": "Grozījums Ukrainas civiliedzīvotāju atbalsta likumā",
+      "status": "Izsludināts",
+      "submitters": "Aizsardzības, iekšlietu un korupcijas novēršanas komisija",
+      "committee": "Aizsardzības, iekšlietu un korupcijas novēršanas komisija",
+      "purposeText": ""
+    },
+    "115/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/7225F32E62629311C2258ECF004FAB47?OpenDocument",
+      "billTitle": "Grozījumi likumā 'Par iedzīvotāju ienākuma nodokli'",
+      "status": "2. lasījums",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "24/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/62F90512FCE91563C2258EC0003E3064?OpenDocument",
+      "billTitle": "Grozījumi Autortiesību likumā",
+      "status": "2. lasījums",
+      "submitters": "Izglītības, kultūras un zinātnes komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "25/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/2B691F3C6F08C9C6C2258EC00041FD93?OpenDocument",
+      "billTitle": "Grozījumi Augstskolu likumā",
+      "status": "2. lasījums",
+      "submitters": "Izglītības, kultūras un zinātnes komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "27/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/D5134A65DA2B1D85C2258EC10030FA2C?OpenDocument",
+      "billTitle": "Par Latvijas Republikas 2025. gada konsolidētā saimnieciskā gada pārskata apstiprināšanu",
+      "status": "Izskatīts",
+      "submitters": "Publisko izdevumu un revīzijas komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Publisko izdevumu un revīzijas komisija. Saeima 17. decembrī saskaņā ar Latvijas Republikas Satversmes 66. pantu apstiprinājusi Ministru kabineta iesniegto Latvijas Republikas 2025. gada konsolidēto saimnieciskā gada pārskatu."
+    },
+    "28/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/300AC7BA006F4CAFC2258EC2003838BC?OpenDocument",
+      "billTitle": "Par 10 442 Latvijas pilsoņu kolektīvā iesnieguma 'Par drošību Latvijas mežos un lāču populācijas ierobežošanu' turpmāko virzību",
+      "status": "Iesniegts",
+      "submitters": "Mandātu, ētikas un iesniegumu komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "29/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/4B0B5B0F300309F0C2258EC3003A1E09?OpenDocument",
+      "billTitle": "Par Saeimas 2026. gada rudens sesijas slēgšanu, 2027. gada ziemas sesijas sākšanu un slēgšanu un pavasara sesijas sākšanu",
+      "status": "Izskatīts",
+      "submitters": "",
+      "committee": "",
+      "purposeText": ""
+    },
+    "30/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/485F56A844167741C2258EC60027EA12?OpenDocument",
+      "billTitle": "Par vismaz daļas no AS 'Latvijas valsts meži' finanšu līdzekļu uzkrājuma 115 055 535 euro apmērā novirzīšanu 2027. gada valsts budžetā diviem ar dabas aizsardzību saistītiem mērķiem",
+      "status": "Izskatīts",
+      "submitters": "Deputāti Šuvajevs Andris, Ņenaševa Antoņina, Lūse Mairita, Simanovska Jana, Levrence Selma Teodora, Hiršs Mārtiņš, Švinka Atis, Burāne Krista, Sprūds Andris, Lāce Agnese",
+      "committee": "",
+      "purposeText": ""
+    },
+    "31/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/501264E030B04721C2258EC7004056CC?OpenDocument",
+      "billTitle": "Par Alises Cunskas apstiprināšanu  par rajona (pilsētas) tiesas tiesnesi",
+      "status": "Izskatīts",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Juridiskā komisija. Saeima 10. decembra sēdē apstiprinājusi Alisi Cunsku par rajona (pilsētas) tiesas tiesnesi bez pilnvaru termiņa ierobežojuma."
+    },
+    "32/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/571D2B7C37BE2113C2258EC700411FF4?OpenDocument",
+      "billTitle": "Par Aijas Mickus iecelšanu  par rajona (pilsētas) tiesas tiesnesi",
+      "status": "Izskatīts",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Juridiskā komisija. Saeima 10. decembra sēdē nolēmusi ar 2027. gada 4. janvāri iecelt Aiju Micku par rajona (pilsētas) tiesas tiesnesi."
+    },
+    "33/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/4475D387DA5E1711C2258EC700418EAF?OpenDocument",
+      "billTitle": "Par Rīgas pilsētas tiesas tiesneses Gitas Lilo atbrīvošanu no tiesneša amata",
+      "status": "Izskatīts",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Juridiskā komisija. Saeima 10. decembra sēdē nolēmusi a r 2026. gada 21. decembri atbrīvot Rīgas pilsētas tiesas tiesnesi Gitu Lilo no tiesneša amata pēc pašas vēlēšanās."
+    },
+    "34/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/BCDD4F2158FA45A0C2258EC70041FD04?OpenDocument",
+      "billTitle": "Par Rīgas rajona tiesas tiesneses Dainidas Sarmas atbrīvošanu no tiesneša amata",
+      "status": "Izskatīts",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Juridiskā komisija. Saeima 10. decembra sēdē nolēmusi a r 2026. gada 29. decembri atbrīvot Rīgas rajona tiesas tiesnesi Dainidu Sarmu no tiesneša amata pēc pašas vēlēšanās."
+    },
+    "35/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/364C88F4382E4010C2258EC80041BE82?OpenDocument",
+      "billTitle": "Par Saeimas piekrišanu valsts galvojuma sniegšanai par 'Air Baltic Corporation AS' saistībām",
+      "status": "Izskatīts",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Budžeta un finanšu (nodokļu) komisija. Saeima 10. decembra sēdē nolēmusi piekrist tam, ka finanšu ministrs atbilstoši “ Air Baltic Corporation AS” finanšu stabilizācijas pasākumu likuma 5. 1 pantam, pamatojoties uz Ministru kabineta 2026. gada 8. decembra sēdes lēmumu (prot."
+    },
+    "37/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/D085953B49071CD8C2258ECA00324A82?OpenDocument",
+      "billTitle": "Par Saeimas deputāta Jura Viļuma atsaukšanu no Aizsardzības, iekšlietu un korupcijas novēršanas komisijas",
+      "status": "Izskatīts",
+      "submitters": "Deputāti Viļums Juris, Melnalksnis Dāvis, Vīksna Aiva, Stērninieks Jānis, Bergmanis Raimonds, Priede Inga, Lazdiņš Juris, Matisone Linda, Jenzis Jānis, Svilāns Andrejs",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Deputāti Viļums Juris, Melnalksnis Dāvis, Vīksna Aiva u.c. (10 iesniedzēji). Saeima 17. decembra sēdē atsaukusi deputātu Juri Viļumu no Saeimas Aizsardzības, iekšlietu un korupcijas novēršanas komisijas un ievēlējusi viņu Saeimas Juridiskajā komisijā."
+    },
+    "38/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/846110EFA8BA35ABC2258ECA0032B206?OpenDocument",
+      "billTitle": "Par Saeimas deputāta Jura Viļuma ievēlēšanu Juridiskajā komisijā",
+      "status": "Izskatīts",
+      "submitters": "Deputāti Viļums Juris, Melnalksnis Dāvis, Vīksna Aiva, Stērninieks Jānis, Bergmanis Raimonds, Priede Inga, Lazdiņš Juris, Matisone Linda, Jenzis Jānis, Svilāns Andrejs",
+      "committee": "",
+      "purposeText": ""
+    },
+    "39/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/83DA937F60CA7BB8C2258ECA004B1E91?OpenDocument",
+      "billTitle": "Par Baltijas Asamblejas Latvijas delegācijas, delegācijas vadītāja un delegācijas vadītāja vietnieka apstiprināšanu",
+      "status": "Izskatīts",
+      "submitters": "Deputāti Viļums Juris, Ņenaševa Antoņina, Ločmele Regīna, Morozs Leontijs, Petkeviča Olga, Djeri Inna, Kalējs Raivis, Jakovļevs Andrejs, Pleškāne Viktorija, Stērninieks Jānis",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Deputāti Viļums Juris, Ņenaševa Antoņina, Ločmele Regīna u.c. (10 iesniedzēji). Saeima 17. decembra sēdē nolēmusi: 1. Apstiprināt Baltijas Asamblejas Latvijas delegāciju šādā sastāvā: Raivis Kalējs (AS), Mārtiņš Prīsis (AS), Jānis Stērninieks (AS), Luīze Utāne (AS), Juris Viļums (AS), Regīna Ločmele (LPV), Olga Petkeviča…"
+    },
+    "41/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/8C55C0E6F8E1E272C2258ECA004BEF45?OpenDocument",
+      "billTitle": "Par Eiropas Padomes Parlamentārās asamblejas Latvijas delegācijas, delegācijas vadītāja un delegācijas vadītāja vietnieka apstiprināšanu",
+      "status": "Izskatīts",
+      "submitters": "Deputāti Braže Baiba, Vīksna Aiva, Stepaņenko Vjačeslavs, Klotiņš Jurģis, Siliņa Evika, Hiršs Mārtiņš, Butāns Artūrs, Grasbergs Jānis, Melnalksnis Dāvis, Lībiņa-Egnere Inese, Zivtiņš Edmunds, Šuvajevs Andris",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Deputāti Braže Baiba, Vīksna Aiva, Stepaņenko Vjačeslavs u.c. (12 iesniedzēji). Saeima 17. decembra sēdē nolēmusi: 1. Apstiprināt Eiropas Padomes Parlamentārās asamblejas Latvijas delegāciju šādā sastāvā: Pastāvīgie pārstāvji: Aiva Vīksna (AS), Mārtiņš Hiršs (PRO ), Baiba Braže (JV)."
+    },
+    "42/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/DF3448F7B3268648C2258ECA004C2F93?OpenDocument",
+      "billTitle": "Par NATO Parlamentārās asamblejas Latvijas delegācijas, delegācijas vadītāja un delegācijas vadītāja vietnieka apstiprināšanu",
+      "status": "Izskatīts",
+      "submitters": "Deputāti Šnore Edvīns, Vējonis Raimonds, Latkovskis Ainars, Zivtiņš Eduards, Sprūds Andris, Bergmanis Raimonds, Butāns Artūrs, Grasbergs Jānis, Stepaņenko Vjačeslavs, Melnalksnis Dāvis, Lībiņa-Egnere Inese, Zivtiņš Edmunds, Šuvajevs Andris",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Deputāti Šnore Edvīns, Vējonis Raimonds, Latkovskis Ainars u.c. (13 iesniedzēji). Saeima 17. decembra sēdē nolēmusi: 1. Apstiprināt NATO Parlamentārās asamblejas Latvijas delegāciju šādā sastāvā: Pastāvīgie pārstāvji: Raimonds Bergmanis (AS), Edvīns Šnore (NA), Ainars Latkovskis (JV)."
+    },
+    "45/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/62D7AFD981AB7C18C2258EC100512B6F?OpenDocument",
+      "billTitle": "Grozījumi Valsts un pašvaldību institūciju amatpersonu un darbinieku atlīdzības likumā",
+      "status": "1. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "45/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/3256FDE2AA337DDDC2258ECF003FA098?OpenDocument",
+      "billTitle": "Par Saeimas piekrišanu likumā 'Par valsts budžetu 2026. gadam un budžeta ietvaru 2026., 2027. un 2028. gadam' noteiktās apropriācijas pārdalei",
+      "status": "Izskatīts",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Budžeta un finanšu (nodokļu) komisija. Saeima 17. decembra sēdē nolēmusi p iekrist likumā “Par valsts budžetu 2026. gadam un budžeta ietvaru 2026., 2027. un 2028. gadam” noteiktās apropriācijas pārdalei 2026. gadā 43 197 euro apmērā no Klimata un enerģētikas ministrijas budžeta programmas 97.00.00 “Nozaru vadība un…"
+    },
+    "48/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/2475EFC2B483C5C9C2258EC2002D7A37?OpenDocument",
+      "billTitle": "Grozījumi Jūras vides aizsardzības un pārvaldības likumā",
+      "status": "2. lasījums",
+      "submitters": "Tautsaimniecības, agrārās, vides un reģionālās politikas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "46/lm15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs_lmp.nsf/0/E176D52A86DD660EC2258ECF00408DF2?OpenDocument",
+      "billTitle": "Par piekrišanu 15. Saeimas deputāta Rūdolfa Brēmaņa krimināllietas turpmākai iztiesāšanai",
+      "status": "Izskatīts",
+      "submitters": "Mandātu, ētikas un iesniegumu komisija",
+      "committee": "",
+      "purposeText": "Iesniedzējs: Mandātu, ētikas un iesniegumu komisija. Saeima 17. decembra sēdē, i zvērtējot Rīgas pilsētas tiesas iesniegumu un pamatojoties uz Latvijas Republikas Satversmes 30. pantu, nolēmusi piekrist deputāta Rūdolfa Brēmaņa krimināllietas turpmākai iztiesāšanai."
+    },
+    "49/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/04A02C2FF03C9D06C2258EC2004166CF?OpenDocument",
+      "billTitle": "Grozījumi likumā 'Par valsts sociālo apdrošināšanu'",
+      "status": "2. lasījums",
+      "submitters": "Sociālo un darba lietu komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "51/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/E4AB5ADF194DAD42C2258EC200460CE7?OpenDocument",
+      "billTitle": "Grozījumi Latvijas Republikas Satversmē",
+      "status": "Nodošana komisijām",
+      "submitters": "Šlesere Dana, Šlesers Ainārs, Ločmele Regīna, Zivtiņš Edmunds, Žemaitis Roberts",
+      "committee": "",
+      "purposeText": ""
+    },
+    "50/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/DA8DFBCD85320161C2258EC20042048E?OpenDocument",
+      "billTitle": "Grozījums Publiskas personas kapitāla daļu un kapitālsabiedrību pārvaldības likumā",
+      "status": "Izsludināts",
+      "submitters": "Vīksna Aiva, Melnalksnis Dāvis, Miķelsone Karīna, Kučinskis Māris, Bergmanis Raimonds, Butāns Artūrs, Vitenbergs Jānis, Mitrevics Uģis, Šuvajevs Andris, Švinka Atis",
+      "committee": "",
+      "purposeText": ""
+    },
+    "52/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/7854D5D7846E1C50C2258EC2005197A6?OpenDocument",
+      "billTitle": "Grozījumi Sabiedriskā labuma organizāciju likumā",
+      "status": "2. lasījums",
+      "submitters": "Valsts pārvaldes un pašvaldības komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "53/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/1115E98C11501626C2258EC200522D5B?OpenDocument",
+      "billTitle": "Grozījumi Dzīvesvietas deklarēšanas likumā",
+      "status": "2. lasījums",
+      "submitters": "Valsts pārvaldes un pašvaldības komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "54/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/146094F80111B91DC2258EC200529D9F?OpenDocument",
+      "billTitle": "Grozījumi Valsts civildienesta likumā",
+      "status": "2. lasījums",
+      "submitters": "Valsts pārvaldes un pašvaldības komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "55/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/D2F8CAA30C3C80B4C2258EC20052F9DC?OpenDocument",
+      "billTitle": "Grozījumi Teritorijas attīstības plānošanas likumā",
+      "status": "2. lasījums",
+      "submitters": "Valsts pārvaldes un pašvaldības komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "57/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/B9DE4CBDD472C8C4C2258EC200544161?OpenDocument",
+      "billTitle": "Grozījumi Naftas produktu cenu pieauguma ierobežošanas likumā",
+      "status": "Nodošana komisijām",
+      "submitters": "Jurēvics Edmunds, Latkovskis Ainars, Braže Baiba, Judins Andrejs, Lībiņa-Egnere Inese, Bērziņa Inga",
+      "committee": "",
+      "purposeText": ""
+    },
+    "56/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/75FBFC35EBAA0283C2258EC20053D8AD?OpenDocument",
+      "billTitle": "Grozījumi Saeimas vēlēšanu likumā",
+      "status": "2. lasījums",
+      "submitters": "Valsts pārvaldes un pašvaldības komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "58/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/692BFEF48D235C68C2258EC30027B95C?OpenDocument",
+      "billTitle": "Grozījumi likumā 'Par kompensāciju par saimnieciskās darbības ierobežojumiem aizsargājamās teritorijās'",
+      "status": "2. lasījums",
+      "submitters": "Tautsaimniecības, agrārās, vides un reģionālās politikas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "59/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/62A63F780D5F846AC2258EC30028B80A?OpenDocument",
+      "billTitle": "Grozījumi likumā 'Par īpaši aizsargājamām dabas teritorijām'",
+      "status": "2. lasījums",
+      "submitters": "Tautsaimniecības, agrārās, vides un reģionālās politikas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "60/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/85081C1F6641F724C2258EC300344CEA?OpenDocument",
+      "billTitle": "Grozījumi Apcietinājumā turēšanas kārtības likumā",
+      "status": "2. lasījums",
+      "submitters": "Aizsardzības, iekšlietu un korupcijas novēršanas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "61/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/24466E3B6699FD8AC2258EC3003531FE?OpenDocument",
+      "billTitle": "Cilvēku tirdzniecības upuru atpazīšanas un atbalsta likums",
+      "status": "2. lasījums",
+      "submitters": "Aizsardzības, iekšlietu un korupcijas novēršanas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "62/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/37B22101F8C0C3F3C2258EC3003618D6?OpenDocument",
+      "billTitle": "Grozījums Ukrainas civiliedzīvotāju atbalsta likumā",
+      "status": "2. lasījums",
+      "submitters": "Aizsardzības, iekšlietu un korupcijas novēršanas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "63/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/094C3BE3930B154DC2258EC30036D4B6?OpenDocument",
+      "billTitle": "Grozījumi Nacionālās drošības likumā",
+      "status": "2. lasījums",
+      "submitters": "Aizsardzības, iekšlietu un korupcijas novēršanas komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "68/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/858CE2BBC753D8CAC2258EC6002A28C1?OpenDocument",
+      "billTitle": "Grozījumi Ēku energoefektivitātes likumā",
+      "status": "Nodošana komisijām",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "71/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/ACE6693B6947B023C2258EC6002C72B4?OpenDocument",
+      "billTitle": "Grozījums Elektronisko dokumentu likumā",
+      "status": "Nodošana komisijām",
+      "submitters": "Judins Andrejs, Lībiņa-Egnere Inese, Jurēvics Edmunds, Bērziņa Inga, Latkovskis Ainars",
+      "committee": "",
+      "purposeText": ""
+    },
+    "72/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/EE3575217114755AC2258EC6002CC6EA?OpenDocument",
+      "billTitle": "Grozījumi Bāriņtiesu likumā",
+      "status": "1. lasījums",
+      "submitters": "Judins Andrejs, Lībiņa-Egnere Inese, Jurēvics Edmunds, Bērziņa Inga, Latkovskis Ainars",
+      "committee": "",
+      "purposeText": ""
+    },
+    "73/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/0DCE67FB4743382CC2258EC7003F8258?OpenDocument",
+      "billTitle": "Grozījumi Azartspēļu un izložu likumā",
+      "status": "2. lasījums",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "74/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/70166C8E98CD12CAC2258EC7004915ED?OpenDocument",
+      "billTitle": "Grozījumi Administratīvā procesa likumā",
+      "status": "2. lasījums",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "75/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/1F2C4BE087F278A6C2258EC70049E452?OpenDocument",
+      "billTitle": "Grozījumi Sabiedrības vajadzībām nepieciešamā nekustamā īpašuma atsavināšanas likumā",
+      "status": "2. lasījums",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "76/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/72FACB63704FFD81C2258EC7004A6CE7?OpenDocument",
+      "billTitle": "Grozījumi Civilprocesa likumā",
+      "status": "2. lasījums",
+      "submitters": "Juridiskā komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "77/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/3D6035A761A88D34C2258EC7004BD11F?OpenDocument",
+      "billTitle": "Grozījumi Darba likumā",
+      "status": "2. lasījums",
+      "submitters": "Sociālo un darba lietu komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "78/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/E7A541979C15D960C2258EC8003C1BDE?OpenDocument",
+      "billTitle": "Grozījumi likumā 'Par iedzīvotāju ienākuma nodokli'",
+      "status": "Nodošana komisijām",
+      "submitters": "Djeri Inna, Sohina Jūlija, Plaude Gita, Klēbahs Artūrs, Dārznieks Edgars, Švecova Ļubova, Sprūde Karina, Stepaņenko Vjačeslavs, Brēmanis Rūdolfs, Stepaņenko Jūlija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "79/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/31BBE8CFFA396938C2258EC80042F617?OpenDocument",
+      "billTitle": "Grozījumi Valsts un pašvaldību institūciju amatpersonu un darbinieku atlīdzības likumā",
+      "status": "Izsludināts",
+      "submitters": "Budžeta un finanšu (nodokļu) komisija",
+      "committee": "",
+      "purposeText": ""
+    },
+    "98/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/DBC2F55694E1AD61C2258ECA0038582A?OpenDocument",
+      "billTitle": "Par Latvijas Republikas valdības un Pakistānas Islāma Republikas valdības konvenciju par nodokļu dubultās uzlikšanas attiecībā uz ienākuma nodokļiem, ļaunprātīgas izvairīšanās no nodokļu maksāšanas un nodokļu nemaksāšanas novēršanu un tās protokolu",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
+    },
+    "81/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/12AEF9254580D569C2258EC80049E23B?OpenDocument",
+      "billTitle": "Grozījumi Ukrainas civiliedzīvotāju atbalsta likumā",
+      "status": "1. lasījums",
+      "submitters": "Lāce Agnese, Šuvajevs Andris, Levrence Selma Teodora, Švinka Atis, Lūse Mairita",
+      "committee": "",
+      "purposeText": ""
+    },
+    "99/lp15": {
+      "billUrl": "https://titania.saeima.lv/LIVS15/saeimalivs15.nsf/0/82638F2E1D91543EC2258ECA0038F187?OpenDocument",
+      "billTitle": "Par Padziļinātas partnerības un sadarbības nolīgumu starp Eiropas Savienību un tās dalībvalstīm, no vienas puses, un Kirgīzu Republiku, no otras puses",
+      "status": "2. lasījums",
+      "submitters": "Ministru kabinets",
+      "committee": "",
+      "purposeText": ""
     }
   },
   "sittings_by_dk": {
@@ -470,6 +926,11 @@
       "sittingUrl": "https://www.saeima.lv/lv/sasaukumi/15-saeima/saeimas-sedes/saeimas-2026-gada-18-novembra-sviniga-sede/",
       "stenogramUrl": "https://www.saeima.lv/lv/sasaukumi/15-saeima/stenogrammas/latvijas-republikas-saeimas-2026-gada-18-novembra-sviniga-sede/",
       "stenogramType": "edited"
+    },
+    "b80169a4-0e5d-4dc8-8449-8e899ae7c08e": {
+      "sittingUrl": "https://www.saeima.lv/lv/sasaukumi/15-saeima/saeimas-sedes/saeimas-2026-gada-10-decembra-karteja-sede/",
+      "stenogramUrl": "https://www.saeima.lv/lv/sasaukumi/15-saeima/stenogrammas/latvijas-republikas-saeimas-2026-gada-10-decembra-sede/",
+      "stenogramType": "edited"
     }
   },
   "slug_to_dk": {
@@ -481,6 +942,7 @@
     "saeimas-2026-gada-3-novembra-arkartas-sede": "3fbd8f22-8bac-4ed9-a986-f93931ad83dd",
     "saeimas-2026-gada-26-novembra-karteja-sede": "0cfbb76e-7f7b-416b-b201-336d5aa08b7e",
     "saeimas-2026-gada-3-decembra-karteja-sede": "d79dcb99-7e22-4507-a661-7ec3bcbd6fee",
-    "saeimas-2026-gada-18-novembra-sviniga-sede": "9ef273d3-ab6a-4f25-bd34-25df1214fd51"
+    "saeimas-2026-gada-18-novembra-sviniga-sede": "9ef273d3-ab6a-4f25-bd34-25df1214fd51",
+    "saeimas-2026-gada-10-decembra-karteja-sede": "b80169a4-0e5d-4dc8-8449-8e899ae7c08e"
   }
 }
